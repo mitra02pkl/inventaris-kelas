@@ -118,6 +118,7 @@ dialog[open]{animation:naik .18s ease-out}
 section+section{margin-top:28px}.isi{padding-top:20px}.isi h2{font-size:19px;margin-bottom:10px}
 .daftar a.nm{text-decoration:none;color:inherit}
 @media (min-width:860px){
+ .muka>.wrap{width:100%}
  .muka{display:grid;grid-template-columns:380px 1fr;min-height:100dvh}.muka .lift .wrap{padding:28px 24px;position:sticky;top:0}
  .denah{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.kamar{min-height:140px}.kamar b{font-size:24px}
  dialog{margin:auto}.nav{left:50%;right:auto;width:480px;transform:translateX(-50%);border:1px solid var(--line);bottom:16px;padding:0}
@@ -133,7 +134,7 @@ section+section{margin-top:28px}.isi{padding-top:20px}.isi h2{font-size:19px;mar
 const CONFIG={
   SUPABASE_URL:'https://kxtslanisblpndmmaley.supabase.co',
   SUPABASE_KEY:'sb_publishable_c7l_I0WsycXI85UEK05vyQ_YRz5MUsC', // publishable key: memang dirancang buat dipasang di halaman publik
-  GAS_URL:'__GAS_URL__'
+  GAS_URL:'https://script.google.com/macros/s/AKfycbyTizBP0TWesyNiPaLbeX0XUtVnkqIBxxrzua_sLIWujTZ3KNgLCdlOjnCwAvS9a89t/exec'
 };
 const $=(s,e=document)=>e.querySelector(s);
 const h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
